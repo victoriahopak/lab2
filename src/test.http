@@ -1,0 +1,32 @@
+### 1. Register a new user (Success)
+POST http://localhost:8080/auth/register
+Content-Type: application/json
+
+{
+  "username": "new_user",
+  "password": "GhgyvfHH5678",
+  "email": "test@example.com",
+  "birthday": "2008-08-08"
+}
+
+### --------------------
+### 2. Register a new user (Failure)
+POST http://localhost:8080/auth/register
+Content-Type: application/json
+
+{
+  "username": "new_user",
+  "password": "123",
+  "email": "test@example.com",
+  "birthday": "2008-08-08"
+}
+
+### --------------------
+### 3. Login with the new user (Success)
+POST http://localhost:8080/auth/login
+Content-Type: application/json
+
+{
+  "username": "new_user",
+  "password": "GhgyvfHH5678"
+}
